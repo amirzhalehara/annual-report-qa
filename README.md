@@ -46,9 +46,9 @@ Built from scratch in Python: PDF parsing, chunking, embeddings, a vector databa
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env               
-mkdir -p data                      
-python build_index.py              
+cp .env.example .env               # add your Anthropic API key
+mkdir -p data                      # save SAP's Integrated Report 2025 (PDF, from SAP's investor relations site) as data/sap_2025.pdf
+python build_index.py              # one-time: embed and store the report
 python -m streamlit run app.py
 ```
 
