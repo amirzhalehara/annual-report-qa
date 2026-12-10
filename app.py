@@ -2,8 +2,8 @@ import time
 
 import streamlit as st
 
-from answer import answer             # your complete RAG function (Stage 7)
-from search import collection         # your vector database (Stage 5)
+from answer import answer             # retrieve + generate
+from search import collection         # the ChromaDB collection
 
 st.set_page_config(page_title="SAP Annual Report Q&A", page_icon="📄")
 
@@ -24,7 +24,7 @@ MODELS = {
 # ---------- helper functions ----------
 
 def match_label(best_distance):
-    """Turn the best search distance into a coloured badge (what you learned in Stage 8)."""
+    """Turn the best search distance into a coloured badge."""
     if best_distance < 0.5:
         return ":green-background[🟢 Strong match in the report]"
     if best_distance < 0.7:

@@ -1,6 +1,6 @@
 import anthropic
 from dotenv import load_dotenv
-from search import search                       # reuse YOUR search function from Stage 6
+from search import search                       # semantic search over the report
 
 load_dotenv()                                   # load your API key from .env
 client = anthropic.Anthropic()

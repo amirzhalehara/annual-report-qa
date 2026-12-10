@@ -1,5 +1,5 @@
 import chromadb
-from ingest import load_pages, chunk_pages, PDF_PATH    # reuse YOUR functions from Stage 4
+from ingest import load_pages, chunk_pages, PDF_PATH    # PDF loading and chunking
 
 client = chromadb.PersistentClient(path="chroma_db")    # a database saved in the folder chroma_db
 collection = client.get_or_create_collection(name="sap_2025")   # like a table inside it
