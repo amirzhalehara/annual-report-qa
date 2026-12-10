@@ -9,6 +9,7 @@ Built from scratch in Python: PDF parsing, chunking, embeddings, a vector databa
 ## How it works
 
 **Indexing (once):** Load PDF → clean → chunk → embed → store in ChromaDB
+
 **Answering (every question):** retrieve the 12 closest chunks → Claude answers only from them, citing pages
 
 | File | Role |
@@ -46,8 +47,8 @@ Built from scratch in Python: PDF parsing, chunking, embeddings, a vector databa
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env               
-
-python build_index.py             
+mkdir -p data                      
+python build_index.py              
 python -m streamlit run app.py
 ```
 
